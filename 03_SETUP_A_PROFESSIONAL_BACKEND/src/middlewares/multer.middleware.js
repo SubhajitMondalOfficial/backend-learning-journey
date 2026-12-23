@@ -1,6 +1,6 @@
 import multer from "multer" 
 
-// multer middleware for handling file uploads
+
 
 const storage = multer.diskStorage({
     destination: function (req, file, cb) {
